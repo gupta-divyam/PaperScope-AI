@@ -63,6 +63,3 @@ The current PDF limit is 25 MB, 250 pages and 300,000 extracted characters. Scan
 python -m unittest discover -s tests
 ```
 
-## Credit
-
-Inspired by Shivansh Gupta's [ResearchPaperAnalyzer](https://github.com/ShivanshGupta1/ResearchPaperAnalyzer). PaperScope is a new implementation generated with AI assistance, not a copy of the original source code.
